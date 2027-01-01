@@ -1,0 +1,10 @@
+{
+  "name": "Rue des Embrouilles",
+  "short_name": "Embrouilles",
+  "lang": "fr",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#14213a",
+  "theme_color": "#14213a",
+  "icons": [{ "src": "icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }]
+}
